@@ -1,1 +1,1 @@
-[[my internal link|internal-ref]] 
+[[my internal link|<https://github.com/lisapro/brom_pics2/wiki/Fluxes>]] 
