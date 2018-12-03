@@ -17,7 +17,6 @@ Draws vertical profiles for all days within a chosen period
 * **Fluxes**: 
 Graph, showing time-dependent changes of fluxes at the Sediment-Water Interface 
 
-![](https://github.com/lisapro/brom_scheme/blob/master/2018-12-03_14-49-03.png)
-
 ### [How to download the code of program](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements)
+### [How to use the program](https://github.com/lisapro/brom_pics/wiki/Buttons_and_Properties) 
 ### [Bottom Redox Model Wiki](https://github.com/BottomRedoxModel/Wiki/wiki)
