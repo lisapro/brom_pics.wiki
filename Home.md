@@ -1,6 +1,6 @@
 ## Welcome to the BROM pictures wiki!
 
-**BROM Pictures** - is a GUI written on Python 3 to visualize results of running Bottom RedOx Model - coupled benthic-pelagic model for simulation of seasonal anoxia and its impact [Article in Geoscientific Model Development (GMD) about the model](http://www.geosci-model-dev.net/10/453/2017/gmd-10-453-2017.pdf)
+**BROM Pictures** - is a GUI written on Python 3 to visualize results of running Bottom RedOx Model - coupled benthic-pelagic biogeochemical model for simulation of seasonal anoxia and its impact [Article in Geoscientific Model Development (GMD) about the model](http://www.geosci-model-dev.net/10/453/2017/gmd-10-453-2017.pdf)
 
 ### Functionality:
 
@@ -15,7 +15,7 @@ For 2D Version of BROM
 Draws vertical profiles for all days within a chosen period
 
 * **Fluxes**: 
-Graph, showing time-depedent changes of fluxes at the Sediment-Water Interface 
+Graph, showing time-dependent changes of fluxes at the Sediment-Water Interface 
 
 ![](https://github.com/lisapro/brom_scheme/blob/master/2018-12-03_14-49-03.png)
 
