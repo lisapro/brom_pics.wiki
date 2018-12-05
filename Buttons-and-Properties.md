@@ -15,13 +15,15 @@ You can download the code following [instructions](https://github.com/lisapro/br
 
 
 ### Properties:
+Change properties of the plot 
 
 **Colour map limits** 
-  * Change limits 
-  * Exact limits 
-  * min water,max water,min sediment,max sediment 
+  * Change limits - If the checkbox is checked, the program takes manually define colormap limits
+  * Exact limits - If the checkbox is checked, the program will not round the limits of colormap
+  * **min water, max water, min sediment, max sediment** - Specify limits here. Use dot "." as the decimal separator. All limits must be specified 
 
 **Distance axis** 
+  * Column - Choose column to plot time-series for. Property is applicable to 2-dimensional version of BROM. 
 
 **Time axis**
 
