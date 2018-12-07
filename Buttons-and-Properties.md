@@ -56,6 +56,9 @@ The numbering of columns starts from 0.
 
 ![](https://github.com/lisapro/brom_scheme/blob/master/properties.png)
 
+
+## Error messages
+
 ***
 ![](https://github.com/lisapro/brom_scheme/blob/master/2018-12-03_14-49-03.png)
 
