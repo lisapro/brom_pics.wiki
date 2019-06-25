@@ -1,8 +1,8 @@
-### The program is written in python3.6 
+### Requirements
 
-[Download Python 3.6](https://www.anaconda.com/download/)
+### The program is written in [python3.6](https://www.anaconda.com/download/)
 
-Install non standard packages with Anaconda Prompt:
+Install non-standard packages with [Anaconda Prompt](https://www.anaconda.com/distribution/):
 
     conda install netCDF4
 
