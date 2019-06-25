@@ -6,9 +6,7 @@ You can download [executable for Windows](https://github.com/lisapro/brom_pics/r
 
 ## Functionality: 
 
-1. Reads NetCDF file produced by BROM model.
+1. Reads NetCDF file produced by BROM model [Bottom Redox Model Wiki](https://github.com/BottomRedoxModel/Wiki/wiki).
 
-1. Visualizes the data according to the user needs.
+1. Visualizes the data according to the user needs. [How to use the program](https://github.com/lisapro/brom_pics/wiki/Buttons-and-Properties) 
 
-### [How to use the program](https://github.com/lisapro/brom_pics/wiki/Buttons-and-Properties) 
-### [Bottom Redox Model Wiki](https://github.com/BottomRedoxModel/Wiki/wiki)
