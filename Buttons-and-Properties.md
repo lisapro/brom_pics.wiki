@@ -1,8 +1,7 @@
-You can download the code following [instructions](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements).
+You can download the code following [instructions](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements) or run the program from the [executable file](https://github.com/lisapro/brom_pics/wiki/How-to-use-the-program-from-Windows-Executable-file)
 
-
-* Run the ***main.py*** module and you will get the file dialog
-* Choose the NetCDF file you want to visualize 
+* Run the program
+* Navigate to the NetCDF file you want to visualize 
 * The program is open (screenshot below)  
 * Choose the variable from the panel on the left
 * Click on one of the buttons to show the plot 
@@ -18,7 +17,7 @@ Click on one of the buttons to show the plot:
 * **Time: All year**: Click to get the color plot,  x - time, y- depth. The function takes 'start' and 'stop' values as parameters.  
 * **Time: Last year**: Click to get the color plot for the last year of calculations,  x - time, y- depth 
 * **Transect 1 Day**: Click to get the color plot for the chosen day of calculations,  x - distance, y- depth.
-Function plots the data from the 'start' day (check Time axis properties)
+The function plots the data from the 'start' day (check Time axis properties)
 
 ## Save Figure 
 ![](https://github.com/lisapro/brom_scheme/blob/master/2018-12-07_12-58-44.png)
@@ -60,7 +59,7 @@ The numbering of columns starts from 0.
 ![](https://github.com/lisapro/brom_scheme/blob/master/properties.png)
   * **Draw year lines** - Show vertical line at the end of each year 
   * **Format time axis** - Show labels for time axis in datetime formate. Default format - days
-  * **Interpolate** - Interpolate values, works for Timeseries and Transect
+  * **Interpolate** - Interpolate values, works for "Timeseries" and "Transect"
 
 ## Error messages
 
