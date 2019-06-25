@@ -1,22 +1,14 @@
-## Welcome to the BROM pictures wiki!
+## Welcome to the _BROM_ _pictures_ wiki!
 
-**BROM Pictures** - is a GUI written on Python 3 to visualize results of running Bottom RedOx Model - coupled benthic-pelagic biogeochemical model for simulation of seasonal anoxia and its impact [Article in Geoscientific Model Development (GMD) about the model](http://www.geosci-model-dev.net/10/453/2017/gmd-10-453-2017.pdf)
+_**BROM Pictures**_ - is a GUI written on Python 3 to visualize results of running Bottom RedOx Model - coupled benthic-pelagic biogeochemical model for simulation of seasonal anoxia and its impact [Article in Geoscientific Model Development (GMD) about the model](http://www.geosci-model-dev.net/10/453/2017/gmd-10-453-2017.pdf)
 
-### Functionality:
+You can download [executable for Windows](https://github.com/lisapro/brom_pics/releases/tag/v1.2.0-alpha) (Then Python is not needed to be installed) or use it from the python [source code](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements)
 
-* **Time-Series plot**: 
-Takes NetCDF file produced after running BROM model. Since BROM is coupled benthic-pelagic model, 
-the output is shown on two panels:  1) Water columns 2) Benthic-Boundary layer + Sediment 
+## Functionality: 
 
-* **Transect**: 
-For 2D Version of BROM 
+1. Reads NetCDF file produced by BROM model.
 
-* **1D graphs**:
-Draws vertical profiles for all days within a chosen period
+1. Visualizes the data according to the user needs.
 
-* **Fluxes**: 
-Graph, showing time-dependent changes of fluxes at the Sediment-Water Interface 
-
-### [How to download the code of program](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements)
 ### [How to use the program](https://github.com/lisapro/brom_pics/wiki/Buttons-and-Properties) 
 ### [Bottom Redox Model Wiki](https://github.com/BottomRedoxModel/Wiki/wiki)
