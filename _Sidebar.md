@@ -1,4 +1,4 @@
-[Home](https://github.com/lisapro/brom_pics/wiki)
+[About](https://github.com/lisapro/brom_pics/wiki)
 
 [Run the program for the source code](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements)
 
