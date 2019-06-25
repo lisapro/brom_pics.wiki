@@ -8,6 +8,8 @@ BROM is a coupled benthic-pelagic biogeochemical model for simulation of seasona
 
 You can either download executable for Windows (Then Python is not needed to be installed) or use it from the python source code. [Get the latest release](https://github.com/lisapro/brom_pics/releases)  
 
-[How to run the program for the source code](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements)
+[How to run the program using the source code](https://github.com/lisapro/brom_pics/wiki/Using-the-program,-requirements)
+
+[How to run the program using Windows executable](https://github.com/lisapro/brom_pics/wiki/How-to-use-the-program-from-Windows-Executable-file)
 
 [How to use the program interface ](https://github.com/lisapro/brom_pics/wiki/Buttons-and-Properties) 
